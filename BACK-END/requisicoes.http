@@ -1,0 +1,64 @@
+# PROFESSORES
+
+### get professores 
+GET http://localhost:3000/professores HTTP/1.1 
+Content-Type: application/json 
+
+### get professor
+GET http://localhost:3000/professores/1 HTTP/1.1
+
+### inserir professor
+POST http://localhost:3000/professores HTTP/1.1 
+Content-Type: application/json
+
+{
+    "nome": "Daniel Anderle",
+    "email": "daniel.anderle@ifc.edu.br"
+}
+
+### alterar professor 
+PUT http://localhost:3000/professores/8 HTTP/1.1 
+Content-Type: application/json 
+
+{
+    "nome": "Daniel Fernando Anderle",
+    "email": "daniel.anderle@ifc.edu.br"
+}
+
+### excluir professor 
+DELETE http://localhost:3000/professores/8 HTTP/1.1
+
+
+# CURSOS
+
+### get cursos
+GET http://localhost:3000/cursos HTTP/1.1 
+Content-Type: application/json 
+
+### get curso
+GET http://localhost:3000/cursos/1 HTTP/1.1
+
+### inserir curso
+POST http://localhost:3000/cursos HTTP/1.1 
+Content-Type: application/json
+
+{
+    "nome": "Bacharelado em Agronomia",
+    "sigla": "AGRO",
+    "descricao": "O curso de Bacharel em Agronomia tem por objetivo formar Engenheiros Agrônomos com forte base técnico-científica e responsabilidade social. Esta formação deve vir acompanhada de princípios que promovam o respeito à fauna e à flora; a conservação e recuperação da qualidade do solo, do ar e da água; o uso tecnológico racional e manejo integrado e sustentável do ambiente; emprego de raciocínio reflexivo, crítico e criativo; atendimento às expectativas humanas e sociais no exercício da atividade profissional, além de compromisso permanente com a educação ambiental e a educação étnico-racial e de gênero.",
+    "id_coordenador": "8"
+}
+
+### alterar curso 
+PUT http://localhost:3000/cursos/4 HTTP/1.1 
+Content-Type: application/json 
+
+{
+    "nome": "Bacharelado em Agronomia",
+    "sigla": "AGRO",
+    "descricao": "O curso de Bacharel em Agronomia tem por objetivo formar Engenheiros Agrônomos com forte base técnico-científica e responsabilidade social. Esta formação deve vir acompanhada de princípios que promovam o respeito à fauna e à flora; a conservação e recuperação da qualidade do solo, do ar e da água; o uso tecnológico racional e manejo integrado e sustentável do ambiente; emprego de raciocínio reflexivo, crítico e criativo; atendimento às expectativas humanas e sociais no exercício da atividade profissional, além de compromisso permanente com a educação ambiental e a educação étnico-racial e de gênero.",
+    "id_coordenador": "1"
+}
+
+### excluir curso
+DELETE http://localhost:3000/cursos/3 HTTP/1.1
